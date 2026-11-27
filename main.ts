@@ -18,7 +18,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 
 const LINE =
-  "I'm sorry I deleted the file you needed, renamed the backup 'final_final_v2,' and then confidently told you it was all part of the plan.";
+  "I'm sorry I deleted your only copy of the file, renamed the backup 'final_final_v2,' and then confidently told you it was all part of the plan.";
 
 const GATE_MIN = 1;
 const GATE_MAX = 200;
